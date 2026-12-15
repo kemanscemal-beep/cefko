@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -99,7 +99,12 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": [
+      "streamix.club",
+      "createlouisville.org",
+      "e.dtscout.com",
+      "tags.crwdcntrl.net"
+    ],
     "ajax": []
   },
   "nuvio": {
