@@ -7,8 +7,8 @@
     {
       "id": "myflixer",
       "name": "MyFlixer",
-      "description": "myflixerfree.tv — Pêvek ile üretildi",
-      "version": "12.0.4",
+      "description": "fmovies-to.one — Pêvek ile üretildi",
+      "version": "12.0.1",
       "author": "kemanscemal-beep",
       "supportedTypes": [
         "movie",
@@ -16,7 +16,7 @@
       ],
       "filename": "providers/myflixer.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=myflixerfree.tv&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=fmovies-to.one&sz=128",
       "contentLanguage": [
         "en"
       ],

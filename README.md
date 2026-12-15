@@ -10,5 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-be
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/manifest.json`
 
 ## Siteler
-- **MyFlixer** — https://myflixerfree.tv
+- **MyFlixer** — https://fmovies-to.one
 
