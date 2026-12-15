@@ -6,10 +6,10 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
-    "url": "{mainUrl}/",
+    "url": "{mainUrl}/search?q={query}",
     "method": "GET",
     "body": null,
     "item": "#xwrapper > div",
@@ -54,7 +54,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["toolaris-app.com", "cupidityconnect.com", "fonts.googleapis.com"],
     "ajax": []
   },
   "nuvio": {
