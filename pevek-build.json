@@ -1,0 +1,11 @@
+{
+  "builtAt": "2026-12-15T04:44:05.497Z",
+  "repo": "kemanscemal-beep/cefko",
+  "sites": 1,
+  "bundles": 0,
+  "cloudstreamModules": [
+    "MyFlixer"
+  ],
+  "nuvioProviders": 1,
+  "errors": []
+}
