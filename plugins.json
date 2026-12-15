@@ -1,10 +1,10 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=fmovies-to.one&sz=128",
-        "fileHash": "sha256-6258af297c6dcc8639d5c5b013286c37224f70ba64dbd23ac5688621b743239c",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=erogarga.com&sz=128",
+        "fileHash": "sha256-d846ab4b2e6ac1fcad73ad9a52fc588e217a54c507fdfe9ab9286ddf5d069811",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/cefko",
-        "fileSize": 132703,
+        "fileSize": 132439,
         "status": 1,
         "language": "en",
         "authors": [
@@ -14,10 +14,10 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12002,
-        "internalName": "MyFlixer",
-        "description": "MyFlixer (fmovies-to.one) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/MyFlixer.cs3",
-        "name": "MyFlixer"
+        "version": 12001,
+        "internalName": "Fmovies",
+        "description": "Fmovies (erogarga.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/Fmovies.cs3",
+        "name": "Fmovies"
     }
 ]
