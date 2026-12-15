@@ -1,2 +1,13 @@
-# cefko
-Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri
+# Cefko  Eklentilerim
+
+Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
+
+## CloudStream
+- Depo: `https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/repo.json`
+- Tek dokunuş: [cloudstreamrepo://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/repo.json](cloudstreamrepo://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/repo.json)
+
+## Nuvio
+- Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/manifest.json`
+
+## Siteler (1)
+- MyFlixer — https://myflixerfree.tv
