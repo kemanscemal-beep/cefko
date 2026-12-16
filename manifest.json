@@ -1,6 +1,6 @@
 {
   "name": "Cefko  Eklentilerim",
-  "version": "2026.12.15",
+  "version": "2026.12.16",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "kemanscemal-beep",
   "scrapers": [
@@ -17,6 +17,28 @@
       "filename": "providers/fmovies.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=erogarga.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "krx18",
+      "name": "Krx18",
+      "description": "krx18.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "kemanscemal-beep",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/krx18.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=krx18.com&sz=128",
       "contentLanguage": [
         "en"
       ],

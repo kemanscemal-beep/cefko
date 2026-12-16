@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscema
 
 ## Siteler
 - **Fmovies** — https://www.erogarga.com
+- **Krx18** — https://krx18.com
 
