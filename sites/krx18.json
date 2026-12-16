@@ -6,7 +6,7 @@
   "lang": "en",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 3,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
@@ -111,7 +111,7 @@
     ]
   },
   "nuvio": {
-    "enabled": true
+    "enabled": false
   },
   "liveUrl": null
 }
