@@ -22,7 +22,7 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=krx18.com&sz=128",
-        "fileHash": "sha256-e24ad0d36f29331d2a773dfa22da25745056276225010be3cf1dcf22373018f2",
+        "fileHash": "sha256-be2128e6641d86d045b8194d33dad3d6ff9d775d1a2b39c46c83c7712da2f14e",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/kemanscemal-beep/cefko",
         "fileSize": 132977,
@@ -35,7 +35,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
+        "version": 12002,
         "internalName": "Krx18",
         "description": "Krx18 (krx18.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/Krx18.cs3",
