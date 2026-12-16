@@ -25,28 +25,6 @@
         "mp4"
       ],
       "supportsExternalPlayer": true
-    },
-    {
-      "id": "krx18",
-      "name": "Krx18",
-      "description": "krx18.com — Pêvek ile üretildi",
-      "version": "12.0.2",
-      "author": "kemanscemal-beep",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "providers/krx18.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=krx18.com&sz=128",
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
     }
   ]
 }
