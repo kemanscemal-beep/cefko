@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "id": "krx18",
+  "name": "Krx18",
+  "mainUrl": "https://krx18.com",
+  "lang": "en",
+  "types": ["Movie", "TvSeries"],
+  "iconUrl": "",
+  "version": 1,
+  "headers": {},
+  "search": {
+    "url": "{mainUrl}/?s={query}",
+    "method": "GET",
+    "body": null,
+    "item": "div.items article, div#archive-content article, div.result-item",
+    "title": "h3 a@text || div.title a@text || img@alt",
+    "href": "h3 a@href || div.title a@href || a@href",
+    "poster": "div.poster img@data-src || img@data-lazy-src || img@data-original || img@src || div.image img@data-src || img@data-lazy-src || img@data-original || img@src || img@data-src || img@data-lazy-src || img@data-original || img@src",
+    "year": "span.year@text || div.data span@text || div.meta span.year@text",
+    "headers": null
+  },
+  "mainPage": [
+    {
+      "name": "Son Eklenenler",
+      "url": "{mainUrl}/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "All 18+",
+      "url": "{mainUrl}/movies/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "X Clip",
+      "url": "{mainUrl}/genre/xxx/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Eng Sub",
+      "url": "{mainUrl}/genre/eng-sub/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Korea",
+      "url": "{mainUrl}/genre/korea/page/{page}/",
+      "item": null
+    },
+    {
+      "name": "Australia",
+      "url": "{mainUrl}/genre/australia/",
+      "item": null
+    },
+    {
+      "name": "Belgium",
+      "url": "{mainUrl}/genre/belgium/",
+      "item": null
+    },
+    {
+      "name": "Canada",
+      "url": "{mainUrl}/genre/canada/",
+      "item": null
+    },
+    {
+      "name": "China",
+      "url": "{mainUrl}/genre/china/page/{page}/",
+      "item": null
+    }
+  ],
+  "load": {
+    "title": "div.data h1@text || h1@text",
+    "poster": "div.poster img@data-src || div.poster img@src || meta[property=og:image]@content",
+    "plot": "div.wp-content p@text || div[itemprop=description]@text || meta[property=og:description]@content",
+    "year": "span.date@text || div.extra span.date@text",
+    "tags": "div.sgeneros a@text",
+    "episodes": null,
+    "rating": null,
+    "duration": null,
+    "actors": null,
+    "trailer": null,
+    "background": null,
+    "recommendations": {
+      "item": "div#single_relacionados article, div.srelacionados article, div.owl-item",
+      "title": null,
+      "href": null,
+      "poster": null
+    }
+  },
+  "links": {
+    "iframe": "iframe@src || iframe@data-src || iframe@data-lazy-src || div.embed iframe@src || div.pframe iframe@src",
+    "alternatives": null,
+    "videoRegex": [
+      "(https?://[^\"'\\s<>]+?\\.m3u8[^\"'\\s<>]*)",
+      "(https?://[^\"'\\s<>]+?\\.mp4[^\"'\\s<>]*)",
+      "(?:^|[^\\w-])[\"']?file[\"']?\\s*:\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?(?:streamUrl|stream_url|hls|hlsUrl|hls_url|hlsSrc|videoUrl|video_url|videoSrc|m3u8|playlistUrl|wurl)[\"']?\\s*[:=]\\s*[\"']([^\"'\\s]+)[\"']",
+      "(?:^|[^\\w-])[\"']?src[\"']?\\s*:\\s*[\"']([^\"'\\s]+\\.(?:m3u8|mp4)(?:\\?[^\"'\\s]*)?)[\"']",
+      "fetch\\(\\s*[\"']([^\"']*(?:playback|play|video|stream|source|hls|m3u8|media)[^\"']*)[\"']"
+    ],
+    "followDepth": 2,
+    "referer": null,
+    "useExtractors": true,
+    "capturedHosts": [],
+    "ajax": [
+      {
+        "item": "li.dooplay_player_option[data-post]",
+        "url": "{mainUrl}/wp-admin/admin-ajax.php",
+        "method": "POST",
+        "body": "action=doo_player_ajax&post={@data-post}&nume={@data-nume}&type={@data-type}",
+        "result": "embed_url"
+      }
+    ]
+  },
+  "nuvio": {
+    "enabled": true
+  },
+  "liveUrl": null
+}

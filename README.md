@@ -9,5 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
 - Fmovies — https://www.erogarga.com
+- Krx18 — https://krx18.com
