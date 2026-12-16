@@ -19,5 +19,26 @@
         "description": "Fmovies (erogarga.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/Fmovies.cs3",
         "name": "Fmovies"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=krx18.com&sz=128",
+        "fileHash": "sha256-e24ad0d36f29331d2a773dfa22da25745056276225010be3cf1dcf22373018f2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/kemanscemal-beep/cefko",
+        "fileSize": 132977,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "kemanscemal-beep"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Krx18",
+        "description": "Krx18 (krx18.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/kemanscemal-beep/cefko/builds/Krx18.cs3",
+        "name": "Krx18"
     }
 ]
